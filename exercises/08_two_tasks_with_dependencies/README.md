@@ -17,8 +17,8 @@ recursively traverse the source folder and output a file called "line_numbers.tx
 which has the structure: "<source_file> <line_number>" for each source file.
 
 Task number 2:
-Run a check on all source files to check that they DONT contain a set of regexps
-(the set of regexps is paramter to be determined by the user)
+Run a check on all source files to check that they DON'T contain a set of regexps
+(the set of regexps is a parameter to be determined by the user)
 If this task finds the regexp in any of the source files, it should fail.
 
 Example: I will pass this -> ["c:\\temp", ...] to your task and it will check

@@ -23,7 +23,7 @@ sudo dpkg --purge gradle
 
 * Second way: install sdkman and then install gradle with it
 
-Do it on your own. No instructon (evil grin...)
+Do it on your own. No instructions (evil grin...)
 
 * Third way: download a binary distribution of gradle
 

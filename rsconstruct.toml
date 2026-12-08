@@ -41,6 +41,11 @@ args = ["--offline", "--no-progress", "--persona=auditor"]
 src_dirs = ["examples", "exercises"]
 src_files = ["README.md"]
 
+# spell-check the Markdown that rumdl lints (accepted words: .zspell-words)
+[processor.checker.zspell]
+src_dirs = ["examples", "exercises"]
+src_files = ["README.md"]
+
 # ─── shell ───────────────────────────────────────────────────────────────────
 
 [processor.checker.ishellcheck]

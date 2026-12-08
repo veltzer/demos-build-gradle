@@ -69,4 +69,4 @@ int main(int argc, char** argv, char** envp) {
 
 * Hint: you also need to install the relevant library.
 
-* Now stop using gradles conventions for folders: put your source in `src` and make gradle use it.
+* Now stop using gradle's conventions for folders: put your source in `src` and make gradle use it.

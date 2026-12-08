@@ -30,7 +30,7 @@ public class HelloWorld {
 }
 ```
 
-* try to compile it by standing in the project root and issueing:
+* try to compile it by standing in the project root and issuing:
 
 ```shell
 gradle
@@ -58,7 +58,7 @@ gradle build
 
 * now that the build worked register what changed in the folder.
 
-* run you appliction:
+* run your application:
 
 ```shell
 java -classpath build/classes/java/main hello.HelloWorld

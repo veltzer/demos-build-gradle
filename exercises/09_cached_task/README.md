@@ -19,4 +19,4 @@ doesn't get run and gradle show you that it gets the output from the cache.
 * If you want to see this in action you must define:
 org.gradle.caching=true
 org.gradle.caching.debug=true
-in gradle.propeties
+in gradle.properties
